@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiCart frontend project</title>
+    <link rel="stylesheet" href="landing.css">
+    <!-- Google Fonts - Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    
+<!--header section-->
+
+<header class="header">
+<div class="header1">
+    <a href="landing.html" class="logo">
+     <i class="fa-solid fa-bag-shopping icon"></i>
+     <span style="color: black;">Multi<span class="spancolor">Cart</span></span>
+</a>
+<!--search button-->
+<input type="search" placeholder="Search for products .." class="landingpagesearch"><i class="fa-solid fa-magnifying-glass glass"></i>
+</div>
+
+
+<div class="header2">
+    <!--nav links-->
+<nav >
+    <ul class="navlinks">
+    <li><a href="landing.html">Home</a></li>
+    <li><a href="#">Shop</a></li>
+    <li><a href="#">Categories</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+</ul>
+</nav>
+<span>
+    <i class="fa-regular fa-heart heart"></i>
+    <i class="fa-solid fa-cart-shopping shop"></i>
+    <a href="login.html" class="btn login-link">
+    <i class="fa-regular fa-user btnicon"></i> Login
+</a>
+</span>
+</div>
+</header>
+<!--main section -->
+<main>
+
+    <div class="hero-slider">
+        <!--hero banner image-->
+        <img src="bannerimages/landingimgtest2.jpeg" alt="MultiCart shopping banner" class="img1" id="heroImage">
+        <!--banner content-->
+        <div class="backgroundtext">
+    <h1 class="h1-increasesize" id="heroTitle">Shop Smart. Live Better.
+    </h1>
+   
+    <p class="p" id="heroDescription">Discover amazing deals on electronic,fashion, home & more.</p>
+    <br>
+    <a href="login.html" id="heroLink">
+        <button type="button" class="btn">Shop Now <i class="fa-solid fa-arrow-right btnicon1"></i></button>
+    </a>
+        </div>
+        <!--previous and next buttons-->
+        <button type="button" class="slider-arrow prev" id="prevBtn">
+             <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button type="button" class="slider-arrow next" id="nextBtn">
+             <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <!--navigation dots-->
+
+        <!--navigation dots-->
+        <div class="slider-dots" id="sliderDots">
+            <button class="dot active" aria-label="banner1"></button>
+            <button class="dot" aria-label="banner2"></button>
+            <button class="dot" aria-label="banner3"></button>
+            <button class="dot" aria-label="banner4"></button>
+            <button class="dot" aria-label="banner5"></button>
+            <button class="dot" aria-label="banner6"></button>
+        </div>
+
+
+    </div>
+</main>
+
+<!--shop by category section-->
+<section class="section">
+<h3 class="h3">Shop by Category</h3>
+<p class="p">Explore our wide range of categories.</p>
+<div class="imgflex">
+    <!--1st image-->
+    <div >
+        <img src="images/headsetimg.jpeg" alt="electronic" class="imgele">
+        <br>
+    
+    </div>
+    <!--2nd image-->
+    <div >
+        <img src="images/tshirtimg.jpeg" alt="electronic" class="imgele">
+        <br>
+        
+    </div>
+    <!--3rd image-->
+    <div>
+        <img src="images/sofaimg.jpeg" alt="electronic" class="imgele">
+        <br>
+        
+    </div>
+    <!--4th image-->
+    <div>
+        <img src="images/beautyimg.jpeg" alt="electronic" class="imgele">
+        <br>
+        
+    </div>
+    <!--5th image-->
+    <div>
+        <img src="images/ballimg.jpeg" alt="electronic" class="imgele">
+        <br>
+       
+    </div>
+    <!--6th image-->
+    <div>
+        <img src="images/toyimg.jpeg" alt="electronic" class="imgele">
+        <br>
+      
+    </div>
+    <!--7th image-->
+    <div>
+        <img src="images/bookimg.jpeg" alt="electronic" class="imgele">
+        <br>
+       
+    </div>
+</div>
+</section>
+
+<section class="section1">
+    <div class="iconflex">
+        <i class="fa-solid fa-truck-fast iconimg"></i>
+        <div>
+            <h3>Free Delivery</h3>
+            <p>On order above ₹499</p>
+        </div>
+    </div>
+    <hr>
+    <div class="iconflex">
+        <i class="fa-solid fa-shield-halved iconimg"></i>
+        <div>
+            <h3>Secure Payments</h3>
+            <p>UPI, Cards & More</p>
+        </div>
+    </div>
+    <hr>
+    <div class="iconflex">
+       <i class="fa-solid fa-rotate-left iconimg"></i>
+        <div>
+            <h3>Easy Returns</h3>
+            <p>Within 7 Days</p>
+        </div>
+    </div>
+    <hr>
+    <div class="iconflex">
+        <i class="fa-solid fa-headset iconimg"></i>
+        <div>
+            <h3>24/7 Support</h3>
+            <p>We're always here</p>
+        </div>
+    </div>
+</section>
+
+<div class="fashion-sale">
+    <div>
+        <img src="images/shopdownimg1.jpeg" alt="shopdownimg1" class="shopdownimg1">
+        <div class="absolute">
+            <h2>Fashion Sale <br> Up to <span>60%</span><span>OFF</span></h2>
+        <a href="login.html">
+            <button type="button" class="btn1">Shop Fashion <i class="fa-solid fa-arrow-right arrow"></i></button>
+        </a>
+        </div>
+    </div>
+    <div>
+        <img src="images/shopdownimg2.jpeg" alt="shopelectronic" class="shopelectronic">
+        <div class="absolute1">
+             <h2>Electronics Bonanza <br> Up to <span>50%</span><span>OFF</span></h2>
+        <a href="login.html">
+            <button type="button" class="btn1">Shop Electronics <i class="fa-solid fa-arrow-right arrow"></i></button>
+        </a>
+        </div>
+    </div>
+</div>
+<footer class="footer">
+<div>
+     <a href="landing.html" class="logo">
+     <i class="fa-solid fa-bag-shopping icon1"></i>
+     <span class="footerwhite">Multi<span class="spancolor">Cart</span></span>
+</a>
+<p class="footerp">Shop Smart Live Better.</p>
+<div class="footerdiv">
+    <p>▶️</p>
+    <p>📸</p>
+    <p>𝔽</p>
+    <p>𝕀𝕟</p>
+    <p>𝕏</p>
+</div>
+</div>
+
+<div class="footer-column1">
+    <h3>Quick Links</h3>
+
+    <a href="landing.html">Home</a>
+    <br>
+    <a href="landing.html">Shop</a>
+    <br>
+    <a href="landing.html">About Us</a>
+    <br>
+    <a href="landing.html">Contact Us</a>
+</div>
+<div class="footer-column1">
+    <h3>Customer Service</h3>
+
+    <a href="landing.html">FAQs</a>
+    <br>
+    <a href="landing.html">Shipping Info</a>
+    <br>
+    <a href="landing.html">Returns & Refunds</a>
+    <br>
+    <a href="landing.html">Track Order</a>
+</div>
+<div class="footer-column1">
+    <h3>About MultiCart</h3>
+
+    <a href="landing.html">Our Story</a>
+    <br>
+    <a href="landing.html">Carrers</a>
+    <br>
+    <a href="landing.html">Blog</a>
+    <br>
+    <a href="landing.html">Press</a>
+</div>
+
+</footer>
+<!--javascript linking-->
+<script src="landing.js"></script>
+</body>
+</html>
